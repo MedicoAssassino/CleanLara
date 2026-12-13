@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>CleanLara</AssemblyName>
+    <RootNamespace>CleanLara</RootNamespace>
+    <ApplicationIcon>Assets\cleanlara.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+    <Version>1.0.0</Version>
+    <Product>CleanLara</Product>
+    <Authors>CleanLara Contributors</Authors>
+    <Description>Lightweight independent Windows local development environment manager</Description>
+    <Copyright>MIT License</Copyright>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\cleanlara.png" />
+    <Resource Include="Assets\cleanlara.ico" />
+  </ItemGroup>
+
+</Project>

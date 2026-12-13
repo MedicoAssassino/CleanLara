@@ -1,0 +1,34 @@
+# Visual Studio / Rider / IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# .NET build artifacts
+src/**/bin/
+src/**/obj/
+
+# Published root binaries (built by scripts/build-release.ps1 or dotnet publish)
+/CleanLara.exe
+/CleanLara.dll
+/CleanLara.pdb
+/CleanLara.deps.json
+/CleanLara.runtimeconfig.json
+
+# Release & temp outputs
+dist/
+tmp/
+
+# Runtime server binaries (downloaded or packaged separately)
+bin/*
+!bin/.gitkeep
+
+# Local web projects
+www/*
+!www/.gitkeep
+
+# Local logs & runtime data
+data/
+logs/
+*.log
